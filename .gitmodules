@@ -1,0 +1,3 @@
+[submodule "b"]
+	path = ../../../../tmp/escape
+	url = https://github.com/x/y.git
