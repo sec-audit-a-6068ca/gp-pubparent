@@ -1,0 +1,2 @@
+* filter=evil diff=evil
+* textconv=/bin/sh
